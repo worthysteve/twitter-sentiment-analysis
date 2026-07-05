@@ -1,0 +1,26 @@
+# Core data stack
+pandas>=2.0,<3
+numpy>=1.24,<2
+matplotlib>=3.7
+seaborn>=0.13
+
+# NLP
+nltk>=3.8
+spacy>=3.7
+textblob>=0.17
+vaderSentiment>=3.3
+
+# Machine learning
+scikit-learn>=1.4,<2
+joblib>=1.3
+
+# Transformer benchmark (needed for the notebook; the Streamlit app itself
+# only serves the classical pipelines)
+torch>=2.1
+transformers>=4.40
+
+# App
+streamlit>=1.30
+
+# Testing
+pytest>=8.0

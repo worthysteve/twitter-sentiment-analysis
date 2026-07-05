@@ -1,0 +1,65 @@
+{
+  "project_title": "Comparative Sentiment Analysis of Twitter Data Using Machine Learning, Lexicon-Based Methods, and Transformer Models",
+  "class_labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "test_set_size": 11645,
+  "default_model": "Random Forest",
+  "models": {
+    "Logistic Regression": {
+      "file": "logistic_regression_pipeline.joblib",
+      "metrics": {
+        "Accuracy": 0.7652,
+        "Macro F1": 0.7614
+      }
+    },
+    "LinearSVM": {
+      "file": "linearsvm_pipeline.joblib",
+      "metrics": {
+        "Accuracy": 0.7436,
+        "Macro F1": 0.737
+      }
+    },
+    "Random Forest": {
+      "file": "random_forest_pipeline.joblib",
+      "metrics": {
+        "Accuracy": 0.9072,
+        "Macro F1": 0.9064
+      }
+    }
+  },
+  "comparison": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9072,
+      "Macro F1": 0.9064
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7652,
+      "Macro F1": 0.7614
+    },
+    {
+      "Model": "LinearSVM",
+      "Accuracy": 0.7436,
+      "Macro F1": 0.737
+    },
+    {
+      "Model": "BERTweet",
+      "Accuracy": 0.6364,
+      "Macro F1": 0.616
+    },
+    {
+      "Model": "TextBlob",
+      "Accuracy": 0.4838,
+      "Macro F1": 0.4678
+    },
+    {
+      "Model": "VADER",
+      "Accuracy": 0.5015,
+      "Macro F1": 0.4665
+    }
+  ]
+}
